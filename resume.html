@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Francisco Ferrer — Printable Curriculum Vitae</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="resume.css" />
+</head>
+<body>
+  <!-- Toolbar hidden when printing -->
+  <div class="print-toolbar no-print" role="region" aria-label="Resume Controls">
+    <div class="toolbar-inner">
+      <a href="index.html" class="tool-btn">&larr; Back to Portfolio</a>
+      <div class="toolbar-right">
+        <button type="button" id="resume-lang-btn" class="tool-btn">Español (ES)</button>
+        <button type="button" id="print-btn" class="tool-btn tool-btn-primary">Print / Save as PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="resume-sheet" id="resume-sheet">
+    <header class="cv-header">
+      <div>
+        <h1 class="cv-name" id="cv-name">Francisco Ferrer</h1>
+        <p class="cv-headline" id="cv-headline">
+          Bilingual Medical Virtual Assistant &amp; Clinical Operations Specialist
+        </p>
+      </div>
+      <div class="cv-contact" id="cv-contact">
+        <span>Email: <a href="mailto:Javiernoa@icloud.com">Javiernoa@icloud.com</a></span>
+        <span>Timezone: VET (UTC-4) · EST-Aligned</span>
+        <span>Languages: Spanish (Native) · English (B2)</span>
+      </div>
+    </header>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title" id="lbl-summary">Professional Summary</h2>
+      <div id="cv-summary"></div>
+    </section>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title" id="lbl-experience">Clinical &amp; Remote Healthcare Experience</h2>
+      <div id="cv-experience"></div>
+    </section>
+
+    <section class="cv-section">
+      <h2 class="cv-section-title" id="lbl-skills">Core Competencies &amp; EHR / Software Tools</h2>
+      <div class="cv-skills-grid" id="cv-skills"></div>
+    </section>
+
+    <div class="cv-bottom-grid">
+      <section class="cv-section">
+        <h2 class="cv-section-title" id="lbl-education">Education &amp; Credentials</h2>
+        <div id="cv-education"></div>
+      </section>
+
+      <section class="cv-section">
+        <h2 class="cv-section-title" id="lbl-setup">Remote Workstation &amp; Languages</h2>
+        <ul class="cv-compact-list" id="cv-setup"></ul>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      let data = null;
+      let lang = "en";
+
+      const labels = {
+        en: {
+          back: "← Back to Portfolio",
+          toggle: "Español (ES)",
+          print: "Print / Save as PDF",
+          summary: "Professional Summary",
+          experience: "Clinical & Remote Healthcare Experience",
+          skills: "Core Competencies & EHR / Software Tools",
+          education: "Education & Credentials",
+          setup: "Remote Workstation & Languages"
+        },
+        es: {
+          back: "← Volver al Portafolio",
+          toggle: "English (EN)",
+          print: "Imprimir / Guardar PDF",
+          summary: "Perfil Profesional",
+          experience: "Experiencia Clínica y en Salud Remota",
+          skills: "Competencias Clave y Herramientas EHR",
+          education: "Educación y Certificaciones",
+          setup: "Estación Remota e Idiomas"
+        }
+      };
+
+      function renderResume() {
+        if (!data) return;
+        const loc = data[lang] || data.en;
+        const l = labels[lang];
+        document.documentElement.lang = lang;
+
+        document.querySelector(".toolbar-inner a").textContent = l.back;
+        document.getElementById("resume-lang-btn").textContent = l.toggle;
+        document.getElementById("print-btn").textContent = l.print;
+        document.getElementById("lbl-summary").textContent = l.summary;
+        document.getElementById("lbl-experience").textContent = l.experience;
+        document.getElementById("lbl-skills").textContent = l.skills;
+        document.getElementById("lbl-education").textContent = l.education;
+        document.getElementById("lbl-setup").textContent = l.setup;
+
+        document.getElementById("cv-name").textContent = loc.hero.name;
+        document.getElementById("cv-headline").textContent = loc.hero.headline;
+
+        const email = (data.meta && data.meta.contact && data.meta.contact.email) || "Javiernoa@icloud.com";
+        document.getElementById("cv-contact").innerHTML = `
+          <span>Email: <a href="mailto:${email}">${email}</a></span>
+          <span>${lang === "en" ? "Timezone: VET (UTC-4) · EST-Aligned" : "Zona horaria: VET (UTC-4) · Horario EST"}</span>
+          <span>${lang === "en" ? "Languages: Spanish (Native) · English (B2)" : "Idiomas: Español (Nativo) · Inglés (B2)"}</span>
+        `;
+
+        document.getElementById("cv-summary").innerHTML = loc.about.paragraphs
+          .slice(0, 2)
+          .map((p) => `<p class="cv-p">${p}</p>`)
+          .join("");
+
+        document.getElementById("cv-experience").innerHTML = loc.experience.items
+          .map(
+            (job) => `
+            <div class="cv-job">
+              <div class="cv-job-head">
+                <strong>${job.role}</strong> — <span>${job.organization} (${job.mode})</span>
+                <span class="cv-date">${job.period}</span>
+              </div>
+              <ul class="cv-list">
+                ${job.highlights.map((h) => `<li>${h}</li>`).join("")}
+              </ul>
+            </div>
+          `
+          )
+          .join("");
+
+        document.getElementById("cv-skills").innerHTML = loc.skills.clusters
+          .map(
+            (c) => `
+            <div class="cv-skill-box">
+              <strong>${c.name}:</strong> ${c.items.join(" · ")}
+            </div>
+          `
+          )
+          .join("");
+
+        document.getElementById("cv-education").innerHTML = loc.education.items
+          .map(
+            (e) => `
+            <p class="cv-p"><strong>${e.degree}</strong> (${e.honors})<br/>${e.institution} — ${e.year}</p>
+          `
+          )
+          .join("");
+
+        document.getElementById("cv-setup").innerHTML = loc.setup.specs
+          .map((s) => `<li><strong>${s.category}:</strong> ${s.value}</li>`)
+          .join("");
+      }
+
+      document.getElementById("resume-lang-btn").addEventListener("click", () => {
+        lang = lang === "en" ? "es" : "en";
+        renderResume();
+      });
+
+      document.getElementById("print-btn").addEventListener("click", () => {
+        window.print();
+      });
+
+      fetch("./content.json", { cache: "no-store" })
+        .then((r) => r.json())
+        .then((json) => {
+          data = json;
+          renderResume();
+        })
+        .catch(() => {});
+    })();
+  </script>
+</body>
+</html>

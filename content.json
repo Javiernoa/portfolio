@@ -1,0 +1,984 @@
+{
+  "meta": {
+    "siteUrl": "https://francisco-ferrer.vercel.app",
+    "cvPdfPath": "assets/Francisco_Ferrer_CV.pdf",
+    "profilePhoto": "",
+    "monogram": "FF",
+    "contact": {
+      "email": "Javiernoa@icloud.com",
+      "linkedin": "",
+      "whatsapp": "",
+      "bookingUrl": ""
+    }
+  },
+  "en": {
+    "langCode": "en",
+    "htmlTitle": "Francisco Ferrer | Bilingual Medical Virtual Assistant & Clinical Operations Specialist",
+    "metaDescription": "Portfolio of Francisco Ferrer — Bilingual Medical Virtual Assistant, Prehospital Emergency Technician (Honors), and Clinical Operations Specialist (EN/ES) aligned with EST hours.",
+    "nav": {
+      "skipToContent": "Skip to main content",
+      "about": "About",
+      "experience": "Experience",
+      "workflows": "Workflows",
+      "skills": "Skills & Tools",
+      "education": "Education",
+      "setup": "Remote Setup",
+      "contact": "Contact",
+      "printableCv": "Printable CV",
+      "langToggleLabel": "Cambiar a Español",
+      "langToggleText": "ES"
+    },
+    "hero": {
+      "statusBadge": "Available for Remote Roles · VET (UTC-4) / EST-Aligned Hours",
+      "name": "Francisco Ferrer",
+      "headline": "Bilingual Medical Virtual Assistant & Clinical Operations Specialist",
+      "subheadline": "Combining hands-on prehospital emergency triage with structured remote medical record compilation, EHR administration (Kareo, Tebra), and accurate English/Spanish healthcare communication.",
+      "primaryCta": "Download CV (PDF)",
+      "secondaryCta": "Open Printable CV",
+      "tertiaryCta": "Contact via Email",
+      "quickFacts": [
+        {
+          "label": "Core Focus",
+          "value": "Medical Records · Patient Support · EN/ES Content Review"
+        },
+        {
+          "label": "EHR Platforms",
+          "value": "Kareo & Tebra Clinical Workflows"
+        },
+        {
+          "label": "Schedule Alignment",
+          "value": "VET (UTC-4) · Real-Time EST Overlap"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "01 / PROFILE & GROWTH MINDSET",
+      "title": "Clinical Precision Meets Remote Operational Discipline",
+      "paragraphs": [
+        "With a foundation as a Prehospital Emergency Technician (graduated with honors from Cruz Roja) and paramedic in high-demand environments, I bring calm decision-making, strict confidentiality, and structured documentation to remote healthcare operations.",
+        "In my remote work at Revive Health Associates, I bridge the gap between clinical teams, patients, and legal professionals—preparing chronological medical summaries for law firms, managing referrals, coordinating bilingual appointments, and maintaining clean EHR records in Kareo and Tebra.",
+        "I adapt rapidly to unfamiliar software and clinical protocols. When existing workflows lack visibility, I build structured patient and operations tracking sheets from scratch so teams never lose track of pending records or follow-ups."
+      ],
+      "pillars": [
+        {
+          "title": "Medico-Legal & Clinical Documentation",
+          "description": "Structured preparation of patient medical records and chronological medical summaries with strict attention to accuracy and confidentiality."
+        },
+        {
+          "title": "Bilingual Patient & Provider Bridge",
+          "description": "Clear, empathetic phone scheduling, appointment confirmations, and live physician–patient interpretation in Spanish (Native) and English (B2)."
+        },
+        {
+          "title": "Rapid Tool Adoption & Systems Building",
+          "description": "Proven ability to master new EHR systems quickly and design custom patient and operations tracking spreadsheets from the ground up."
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "02 / CAREER EXPERIENCE",
+      "title": "From Prehospital Emergency Care to Remote Medical Administration",
+      "items": [
+        {
+          "role": "Bilingual Virtual Medical Assistant",
+          "organization": "Revive Health Associates",
+          "mode": "Remote",
+          "period": "2025 – 2026",
+          "badge": "Remote Healthcare & Medico-Legal",
+          "highlights": [
+            "Prepared patient medical records for law firms, producing clear chronological medical summaries for case review.",
+            "Processed incoming and outgoing medical referrals while maintaining structured patient tracking sheets.",
+            "Scheduled and confirmed patient appointments by phone in both English and Spanish.",
+            "Provided real-time bilingual interpretation between physicians and patients during consultations.",
+            "Entered, verified, and updated clinical documentation in EHR platforms (Kareo and Tebra)."
+          ]
+        },
+        {
+          "role": "Paramedic & User Support",
+          "organization": "+Vida",
+          "mode": "Clinical & Field Operations",
+          "period": "2024 – 2026",
+          "badge": "Patient Support & Coordination",
+          "highlights": [
+            "Handled high-demand user and patient interactions with composure, active listening, and clear guidance.",
+            "Delivered psychological first aid to patients and families experiencing acute medical stress.",
+            "Coordinated cross-department information flow to align dispatch, clinical staff, and user follow-up."
+          ]
+        },
+        {
+          "role": "Rescue Paramedic",
+          "organization": "Civil Protection and Disaster Management, El Hatillo",
+          "mode": "Emergency Response",
+          "period": "2021 – 2024",
+          "badge": "Critical Triage & Reporting",
+          "highlights": [
+            "Executed critical emergency response and rapid prehospital patient needs assessment under pressure.",
+            "Authored structured technical incident reports documenting patient status and field interventions.",
+            "Maintained strict compliance with clinical safety and operational response protocols."
+          ]
+        }
+      ]
+    },
+    "workflows": {
+      "eyebrow": "03 / INTERACTIVE WORKFLOWS & ARCHITECTURE",
+      "title": "How I Execute Remote Clinical & Bilingual Operations",
+      "subtitle": "Interactive SVG architecture diagrams illustrating my clinical-to-remote career path, record workflows, bilingual quality gates, and operational systems. Select any node to inspect details.",
+      "inspectHint": "Click any node in the diagram to inspect",
+      "cards": [
+        {
+          "id": "diagram-career",
+          "type": "career-timeline",
+          "layout": "wide",
+          "tag": "Interactive Timeline · 2021 – 2026",
+          "title": "Clinical-to-Remote Evolution Timeline",
+          "description": "How prehospital emergency care, honors clinical training (Cruz Roja, 2023), and high-demand user support evolved into remote medical administration.",
+          "nodes": [
+            {
+              "period": "2021 – 2024",
+              "title": "Rescue Paramedic",
+              "subtitle": "Civil Protection, El Hatillo",
+              "detail": "Executed critical emergency response and rapid prehospital needs assessment under pressure, authoring structured technical incident reports and maintaining strict protocol compliance. Completed Prehospital Emergency Technician degree with Honors at Cruz Roja (2023).",
+              "toolsLabel": "Core Competencies",
+              "tools": "Rapid Triage · Technical Incident Reports · Safety Protocols · Cruz Roja (Honors)"
+            },
+            {
+              "period": "2024 – 2026",
+              "title": "Paramedic & User Support",
+              "subtitle": "+Vida · Clinical & Field Ops",
+              "detail": "Managed high-demand user and patient interactions with composure and active listening, providing psychological first aid and coordinating cross-department information flow between clinical teams and dispatch.",
+              "toolsLabel": "Core Competencies",
+              "tools": "Psychological First Aid · Crisis De-Escalation · Cross-Department Flow"
+            },
+            {
+              "period": "2025 – 2026",
+              "title": "Bilingual Virtual Medical Assistant",
+              "subtitle": "Revive Health Associates · Remote",
+              "detail": "Prepared chronological medical summaries for law firms, processed medical referrals, built structured patient tracking sheets from scratch, scheduled bilingual appointments, interpreted live between physicians and patients, and updated Kareo & Tebra EHRs.",
+              "toolsLabel": "Platforms & Execution",
+              "tools": "Kareo EHR · Tebra EHR · Chronological Summaries · EN/ES Interpretation"
+            }
+          ]
+        },
+        {
+          "id": "diagram-records",
+          "type": "records-pipeline",
+          "layout": "wide",
+          "tag": "Remote Medical Records",
+          "title": "End-to-End Medical Record & EHR Workflow",
+          "description": "Standard operating sequence for handling clinical and medico-legal documentation remotely with zero-error traceability.",
+          "nodes": [
+            {
+              "step": "01",
+              "tag": "STEP 01 · INTAKE",
+              "title": "Case & Referral Intake",
+              "detail": "Log incoming clinical requests, medical referrals, and legal record packets into structured tracking sheets from scratch so zero deadlines or missing charts slip through.",
+              "toolsLabel": "Output",
+              "tools": "Structured Patient & Referral Tracking Log"
+            },
+            {
+              "step": "02",
+              "tag": "STEP 02 · COMPILING",
+              "title": "Chronological Medical Summary",
+              "detail": "Review multi-visit clinical histories, organize diagnostic dates, treatments, and provider notes in strict chronological sequence, and assemble clean record packets for law firms and care teams.",
+              "toolsLabel": "Output",
+              "tools": "Chronological Medical Summary & Indexed Record Packet"
+            },
+            {
+              "step": "03",
+              "tag": "STEP 03 · EHR ENTRY",
+              "title": "EHR Clinical Documentation",
+              "detail": "Enter, cross-check, and update patient demographics, referral statuses, encounter notes, and uploaded records inside Kareo and Tebra EHR platforms.",
+              "toolsLabel": "Platforms",
+              "tools": "Kareo EHR · Tebra EHR"
+            },
+            {
+              "step": "04",
+              "tag": "STEP 04 · SCHEDULING",
+              "title": "Bilingual Appointment Coordination",
+              "detail": "Conduct outbound and inbound phone scheduling and appointment confirmations in both English and Spanish, verifying patient readiness and provider availability.",
+              "toolsLabel": "Languages",
+              "tools": "Spanish (Native) · English (B2)"
+            },
+            {
+              "step": "05",
+              "tag": "STEP 05 · LIVE CARE",
+              "title": "Physician–Patient Interpretation",
+              "detail": "Deliver accurate, real-time consecutive interpretation between physicians and patients during consultations so clinical instructions and symptom histories are clearly understood.",
+              "toolsLabel": "Mode",
+              "tools": "Real-Time Telehealth & Phone Interpretation"
+            },
+            {
+              "step": "06",
+              "tag": "STEP 06 · QA AUDIT",
+              "title": "Confidentiality & Completeness Audit",
+              "detail": "Verify document completeness, naming conventions, and strict patient privacy compliance before final handoff to providers, patients, or legal teams.",
+              "toolsLabel": "Standard",
+              "tools": "Strict Patient Confidentiality & Zero-Omission Check"
+            }
+          ]
+        },
+        {
+          "id": "diagram-content-review",
+          "type": "content-review",
+          "layout": "half",
+          "tag": "Bilingual Quality Assurance",
+          "title": "How I Review Bilingual Healthcare Content (EN / ES)",
+          "description": "Four-gate clinical verification architecture for patient instructions, intake forms, and bilingual healthcare communications.",
+          "nodes": [
+            {
+              "tag": "GATE 01",
+              "title": "Clinical & Anatomical Accuracy",
+              "detail": "Verify that symptoms, diagnoses, procedures, and clinical instructions preserve exact medical intent without distortion between English and Spanish.",
+              "toolsLabel": "Focus",
+              "tools": "Prehospital & Clinical Terminology Verification"
+            },
+            {
+              "tag": "GATE 02",
+              "title": "Cross-Language Term Consistency",
+              "detail": "Ensure standardized healthcare terminology across intake questionnaires, referral forms, and patient guides in both languages.",
+              "toolsLabel": "Focus",
+              "tools": "EN ↔ ES Bilingual Glossary Alignment"
+            },
+            {
+              "tag": "GATE 03",
+              "title": "Patient Comprehension & Clarity",
+              "detail": "Eliminate ambiguous phrasing so patients clearly understand preparation steps, appointment instructions, and follow-up actions.",
+              "toolsLabel": "Focus",
+              "tools": "Actionable, Reader-Friendly Healthcare Copy"
+            },
+            {
+              "tag": "GATE 04",
+              "title": "Empathetic Tone & Cultural Register",
+              "detail": "Adapt tone to maintain calm, respectful, and supportive communication suitable for patients navigating medical or legal-medical processes.",
+              "toolsLabel": "Focus",
+              "tools": "Patient-Centered Communication Standards"
+            }
+          ]
+        },
+        {
+          "id": "diagram-emergency",
+          "type": "emergency-flow",
+          "layout": "half",
+          "tag": "Field Methodology",
+          "title": "Emergency Response & Crisis De-Escalation Flow",
+          "description": "Prehospital emergency methodology applied to high-pressure patient support and urgent clinical coordination.",
+          "nodes": [
+            {
+              "tag": "PHASE 01",
+              "title": "Rapid Assessment & Triage",
+              "detail": "Identify primary urgency indicators within seconds through structured questioning and calm situational analysis.",
+              "toolsLabel": "Remote Application",
+              "tools": "Prioritizing urgent patient calls & time-sensitive referrals"
+            },
+            {
+              "tag": "PHASE 02",
+              "title": "Psychological First Aid",
+              "detail": "De-escalate acute stress using active listening, steady vocal pacing, and clear reassurance for distressed patients and families.",
+              "toolsLabel": "Remote Application",
+              "tools": "Handling anxious callers with empathy & composure"
+            },
+            {
+              "tag": "PHASE 03",
+              "title": "Cross-Team Information Flow",
+              "detail": "Relay concise, structured status updates between dispatch, physicians, and support staff without information loss.",
+              "toolsLabel": "Remote Application",
+              "tools": "Coordinating physicians, admin teams & legal contacts"
+            },
+            {
+              "tag": "PHASE 04",
+              "title": "Technical Incident Reporting",
+              "detail": "Document every intervention, timeline milestone, and outcome with objective precision.",
+              "toolsLabel": "Remote Application",
+              "tools": "Audit-ready EHR notes & chronological medical records"
+            }
+          ]
+        },
+        {
+          "id": "diagram-skills-map",
+          "type": "skills-map",
+          "layout": "half",
+          "tag": "Competency Architecture",
+          "title": "Interactive Competency & Toolstack Cluster Map",
+          "description": "Four integrated operational domains connecting clinical judgment with remote administrative tools.",
+          "nodes": [
+            {
+              "tag": "CLUSTER 01",
+              "title": "Medical Administration",
+              "detail": "Patient medical record preparation, chronological medical summaries for law firms, referral processing, appointment scheduling, and strict confidentiality.",
+              "toolsLabel": "Core Outputs",
+              "tools": "Chronological Summaries · Referral Logs · Clean Charts"
+            },
+            {
+              "tag": "CLUSTER 02",
+              "title": "Patient Care & Support",
+              "detail": "Bilingual patient support (EN/ES), live physician–patient interpretation, prehospital triage, psychological first aid, and active listening.",
+              "toolsLabel": "Languages",
+              "tools": "Spanish (Native) · English (B2)"
+            },
+            {
+              "tag": "CLUSTER 03",
+              "title": "Clinical Operations & Quality",
+              "detail": "Building patient and operations tracking sheets from scratch, cross-department information flow, and bilingual healthcare content review.",
+              "toolsLabel": "Quality Focus",
+              "tools": "Zero-Gap Tracking · Bilingual Content QA"
+            },
+            {
+              "tag": "CLUSTER 04",
+              "title": "Software & EHR Platforms",
+              "detail": "Hands-on daily execution in Kareo and Tebra EHRs, Microsoft Excel tracking workbooks, Word documentation, and Canva visual materials.",
+              "toolsLabel": "Stack",
+              "tools": "Kareo · Tebra · Excel · Word · Canva"
+            }
+          ]
+        },
+        {
+          "id": "diagram-learning",
+          "type": "learning-transfer",
+          "layout": "half",
+          "tag": "Growth Mindset",
+          "title": "What I've Learned: Field-to-Remote Transfer Path",
+          "description": "How habits forged in emergency response translate directly into dependable remote healthcare operations.",
+          "nodes": [
+            {
+              "tag": "TRANSFER 01",
+              "fromLabel": "High-Pressure Prehospital Triage",
+              "title": "Calm Prioritization of Urgent Queues",
+              "detail": "Field triage taught me to separate critical emergencies from routine tasks immediately—applied daily to urgent medical referrals and high-volume patient call queues."
+            },
+            {
+              "tag": "TRANSFER 02",
+              "fromLabel": "Technical Incident Reporting",
+              "title": "Chronological Medico-Legal Summaries",
+              "detail": "Writing objective prehospital reports translated naturally into assembling accurate, chronological medical summaries for law firms and clinical case reviews."
+            },
+            {
+              "tag": "TRANSFER 03",
+              "fromLabel": "Cross-Department Dispatch Flow",
+              "title": "Custom Tracking Sheets From Scratch",
+              "detail": "Coordinating multi-team emergency communications inspired me to build structured Excel patient and operations tracking sheets whenever a team needs clear visibility."
+            },
+            {
+              "tag": "TRANSFER 04",
+              "fromLabel": "Rapid Clinical Protocol Mastery",
+              "title": "Fast Onboarding in Kareo & Tebra",
+              "detail": "Adapting quickly to evolving clinical protocols in the field enables me to learn new EHR platforms and remote workflows rapidly with minimal ramp-up time."
+            }
+          ]
+        }
+      ]
+    },
+    "skills": {
+      "eyebrow": "04 / COMPETENCIES & TOOLSTACK",
+      "title": "Skills & Platforms Grouped by Operational Cluster",
+      "subtitle": "Organized by functional domain—backed by direct clinical and administrative execution rather than arbitrary self-ratings.",
+      "clusters": [
+        {
+          "name": "Medical Administration",
+          "icon": "clipboard",
+          "items": [
+            "Patient Medical Records Preparation",
+            "Chronological Medical Summaries (Law Firms)",
+            "Medical Referral Processing",
+            "Appointment Scheduling & Confirmation",
+            "Clinical EHR Data Entry",
+            "Patient Confidentiality & Privacy"
+          ]
+        },
+        {
+          "name": "Patient Care & Support",
+          "icon": "heart",
+          "items": [
+            "Bilingual Patient Support (EN / ES)",
+            "Physician–Patient Medical Interpretation",
+            "Prehospital Patient Triage",
+            "Psychological First Aid",
+            "Crisis De-Escalation",
+            "Active Listening"
+          ]
+        },
+        {
+          "name": "Clinical Operations & Quality",
+          "icon": "layers",
+          "items": [
+            "Patient & Operations Tracking Sheets (From Scratch)",
+            "Cross-Department Information Flow",
+            "Spanish / English Healthcare Content Review",
+            "Technical Incident Reporting",
+            "Safety Protocol Compliance",
+            "Rapid Needs Analysis"
+          ]
+        },
+        {
+          "name": "Software & Tools",
+          "icon": "terminal",
+          "items": [
+            "Kareo EHR",
+            "Tebra EHR",
+            "Microsoft Excel (Tracking & Logs)",
+            "Microsoft Word & Office Suite",
+            "Canva (Visual & Healthcare Materials)",
+            "Bilingual Phone & Video Systems"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "eyebrow": "05 / EDUCATION & CREDENTIALS",
+      "title": "Formal Clinical Training",
+      "items": [
+        {
+          "degree": "Prehospital Emergency Technician",
+          "honors": "Graduated with Honors",
+          "institution": "Cruz Roja — Seccional El Tigre",
+          "year": "2023",
+          "details": "Comprehensive training in emergency medical response, patient triage, stabilization protocols, clinical documentation, and ethical patient care."
+        }
+      ]
+    },
+    "languages": {
+      "eyebrow": "06 / LANGUAGES",
+      "title": "Bilingual Communication Profile",
+      "subtitle": "Transparent language proficiency aligned with real clinical and administrative workflows.",
+      "items": [
+        {
+          "language": "Spanish",
+          "level": "Native",
+          "badge": "Native Speaker",
+          "description": "Full clinical, legal-medical, and patient-facing fluency across written documentation, phone support, and healthcare content review."
+        },
+        {
+          "language": "English",
+          "level": "B2 — Upper-Intermediate",
+          "badge": "CEFR B2",
+          "description": "Effective professional command for inbound/outbound patient scheduling, physician–patient interpretation, EHR documentation, and bilingual healthcare content review."
+        }
+      ]
+    },
+    "setup": {
+      "eyebrow": "07 / REMOTE-READY INFRASTRUCTURE",
+      "title": "Dedicated Home Office Workstation",
+      "subtitle": "Reliable hardware, HD video capability, and uninterrupted power/connectivity built for full-time remote healthcare operations.",
+      "specs": [
+        {
+          "category": "Processor",
+          "value": "Intel Core i5 (12th Gen)",
+          "detail": "Responsive multitasking across EHR platforms, spreadsheets, and call tools"
+        },
+        {
+          "category": "Memory & Storage",
+          "value": "20 GB RAM · 256 GB SSD",
+          "detail": "Smooth handling of large multi-page medical record PDFs and concurrent browser tabs"
+        },
+        {
+          "category": "Video Conferencing",
+          "value": "1080p HD Camera Setup (iPhone HD)",
+          "detail": "Crisp, professional video quality for team standups, interviews, and telehealth coordination"
+        },
+        {
+          "category": "Power & Connectivity",
+          "value": "Stable Internet & Constant Electricity",
+          "detail": "Dependable uptime aligned with VET (UTC-4) and US Eastern (EST) schedules"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "08 / DIRECT CONTACT",
+      "title": "Ready to Support Your Clinical or Healthcare Operations Team",
+      "subtitle": "Reach out directly via email to discuss bilingual medical administration, patient support, or Spanish/English healthcare content review.",
+      "emailLabel": "Direct Email",
+      "copyButton": "Copy Email",
+      "copiedFeedback": "Email copied to clipboard",
+      "sendEmailButton": "Send an Email",
+      "downloadCvButton": "Download CV (PDF)",
+      "printableCvButton": "Printable Resume"
+    },
+    "footer": {
+      "copyright": "Francisco Ferrer — Bilingual Medical Virtual Assistant & Clinical Operations Specialist.",
+      "note": "Stage 3 · Interactive SVG Architecture & Apple-Style Scroll Motion · Powered by content.json"
+    }
+  },
+  "es": {
+    "langCode": "es",
+    "htmlTitle": "Francisco Ferrer | Asistente Virtual Médico Bilingüe y Especialista en Operaciones Clínicas",
+    "metaDescription": "Portafolio de Francisco Ferrer — Asistente Virtual Médico Bilingüe, Técnico en Emergencias Prehospitalarias (Con Honores) y Especialista en Operaciones Clínicas (EN/ES) alineado con horario EST.",
+    "nav": {
+      "skipToContent": "Saltar al contenido principal",
+      "about": "Perfil",
+      "experience": "Experiencia",
+      "workflows": "Flujos",
+      "skills": "Habilidades",
+      "education": "Educación",
+      "setup": "Equipo Remoto",
+      "contact": "Contacto",
+      "printableCv": "CV Imprimible",
+      "langToggleLabel": "Switch to English",
+      "langToggleText": "EN"
+    },
+    "hero": {
+      "statusBadge": "Disponible para roles remotos · Zona horaria VET (UTC-4) / Horario EST",
+      "name": "Francisco Ferrer",
+      "headline": "Asistente Virtual Médico Bilingüe y Especialista en Operaciones Clínicas",
+      "subheadline": "Combino experiencia en triaje de emergencias prehospitalarias con preparación remota de expedientes médicos, gestión en EHR (Kareo, Tebra) y comunicación precisa en salud en inglés y español.",
+      "primaryCta": "Descargar CV (PDF)",
+      "secondaryCta": "Ver CV Imprimible",
+      "tertiaryCta": "Contactar por Correo",
+      "quickFacts": [
+        {
+          "label": "Enfoque Principal",
+          "value": "Expedientes Médicos · Soporte al Paciente · Revisión EN/ES"
+        },
+        {
+          "label": "Plataformas EHR",
+          "value": "Flujos clínicos en Kareo y Tebra"
+        },
+        {
+          "label": "Disponibilidad Horaria",
+          "value": "VET (UTC-4) · Sincronizado con horario EST"
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "01 / PERFIL Y MENTALIDAD DE CRECIMIENTO",
+      "title": "Precisión Clínica Aplicada a Operaciones Médicas Remotas",
+      "paragraphs": [
+        "Con formación como Técnico en Emergencias Prehospitalarias (egresado con honores de la Cruz Roja) y experiencia como paramédico en entornos de alta demanda, aporto serenidad, confidencialidad estricta y documentación estructurada a equipos de salud remotos.",
+        "En mi labor remota en Revive Health Associates, conecto equipos clínicos, pacientes y bufetes legales mediante la elaboración de resúmenes médicos cronológicos, gestión de referencias, programación bilingüe de citas y registro clínico en Kareo y Tebra.",
+        "Aprendo herramientas nuevas con rapidez. Cuando un proceso operativo carece de trazabilidad, diseño desde cero hojas de seguimiento de pacientes y operaciones para garantizar control total sobre cada caso."
+      ],
+      "pillars": [
+        {
+          "title": "Documentación Clínica y Médico-Legal",
+          "description": "Preparación estructurada de historiales médicos y resúmenes médicos cronológicos con rigor en precisión y confidencialidad."
+        },
+        {
+          "title": "Puente Bilingüe entre Médicos y Pacientes",
+          "description": "Agendamiento telefónico empático, confirmación de citas e interpretación médica en vivo en español (nativo) e inglés (B2)."
+        },
+        {
+          "title": "Adopción Rápida de Herramientas y Sistemas",
+          "description": "Capacidad comprobada para dominar nuevos sistemas EHR rápidamente y crear hojas de seguimiento operativo desde cero."
+        }
+      ]
+    },
+    "experience": {
+      "eyebrow": "02 / EXPERIENCIA PROFESIONAL",
+      "title": "De la Atención Prehospitalaria a la Administración Médica Remota",
+      "items": [
+        {
+          "role": "Asistente Virtual Médico Bilingüe",
+          "organization": "Revive Health Associates",
+          "mode": "Remoto",
+          "period": "2025 – 2026",
+          "badge": "Salud Remota y Área Médico-Legal",
+          "highlights": [
+            "Preparación de expedientes médicos de pacientes para bufetes de abogados, elaborando resúmenes médicos cronológicos claros.",
+            "Procesamiento de referencias médicas y mantenimiento de hojas estructuradas de seguimiento de pacientes.",
+            "Programación y confirmación de citas médicas por teléfono en inglés y español.",
+            "Interpretación bilingüe en tiempo real entre médicos y pacientes durante consultas.",
+            "Registro, verificación y actualización de datos clínicos en sistemas EHR (Kareo y Tebra)."
+          ]
+        },
+        {
+          "role": "Paramédico y Soporte al Usuario",
+          "organization": "+Vida",
+          "mode": "Operaciones Clínicas y de Campo",
+          "period": "2024 – 2026",
+          "badge": "Soporte al Paciente y Coordinación",
+          "highlights": [
+            "Gestión de interacciones de alta demanda con pacientes y usuarios manteniendo calma y escucha activa.",
+            "Aplicación de primeros auxilios psicológicos en situaciones de estrés agudo y urgencia.",
+            "Coordinación del flujo de información entre departamentos para agilizar la atención."
+          ]
+        },
+        {
+          "role": "Paramédico de Rescate",
+          "organization": "Protección Civil y Administración de Desastres, El Hatillo",
+          "mode": "Respuesta a Emergencias",
+          "period": "2021 – 2024",
+          "badge": "Triaje Crítico e Informes Técnicos",
+          "highlights": [
+            "Respuesta a emergencias críticas y evaluación rápida de necesidades del paciente en escena.",
+            "Redacción de informes técnicos estructurados sobre atención prehospitalaria y evolución del caso.",
+            "Cumplimiento estricto de protocolos de seguridad clínica y operativa."
+          ]
+        }
+      ]
+    },
+    "workflows": {
+      "eyebrow": "03 / FLUJOS INTERACTIVOS Y ARQUITECTURA",
+      "title": "Cómo Ejecuto Operaciones Clínicas y Bilingües en Remoto",
+      "subtitle": "Diagramas SVG interactivos que ilustran mi trayectoria clínica hacia remoto, flujos de expedientes, filtros de calidad bilingüe y sistemas operativos. Selecciona cualquier nodo para inspeccionarlo.",
+      "inspectHint": "Haz clic en cualquier nodo del diagrama para ver detalles",
+      "cards": [
+        {
+          "id": "diagram-career",
+          "type": "career-timeline",
+          "layout": "wide",
+          "tag": "Línea de Tiempo Interactiva · 2021 – 2026",
+          "title": "Evolución Profesional: De Campo a Administración Remota",
+          "description": "Cómo la atención prehospitalaria, la formación clínica con honores (Cruz Roja, 2023) y el soporte al usuario evolucionaron hacia la gestión médica remota.",
+          "nodes": [
+            {
+              "period": "2021 – 2024",
+              "title": "Paramédico de Rescate",
+              "subtitle": "Protección Civil, El Hatillo",
+              "detail": "Respuesta a emergencias críticas y evaluación rápida de necesidades del paciente bajo presión, redactando informes técnicos estructurados y cumpliendo protocolos estrictos. Egresado con Honores como Técnico en Emergencias Prehospitalarias en la Cruz Roja (2023).",
+              "toolsLabel": "Competencias Clave",
+              "tools": "Triaje Rápido · Informes Técnicos · Protocolos de Seguridad · Cruz Roja (Honores)"
+            },
+            {
+              "period": "2024 – 2026",
+              "title": "Paramédico y Soporte al Usuario",
+              "subtitle": "+Vida · Operaciones Clínicas y de Campo",
+              "detail": "Atención de interacciones de alta demanda con pacientes y usuarios manteniendo calma y escucha activa, aplicando primeros auxilios psicológicos y coordinando el flujo de información entre departamentos.",
+              "toolsLabel": "Competencias Clave",
+              "tools": "Primeros Auxilios Psicológicos · Desescalada de Crisis · Flujo Interdepartamental"
+            },
+            {
+              "period": "2025 – 2026",
+              "title": "Asistente Virtual Médico Bilingüe",
+              "subtitle": "Revive Health Associates · Remoto",
+              "detail": "Elaboración de resúmenes médicos cronológicos para bufetes de abogados, procesamiento de referencias, diseño desde cero de hojas de seguimiento, agendamiento bilingüe, interpretación médico–paciente en vivo y registro en Kareo y Tebra.",
+              "toolsLabel": "Plataformas y Ejecución",
+              "tools": "Kareo EHR · Tebra EHR · Resúmenes Cronológicos · Interpretación EN/ES"
+            }
+          ]
+        },
+        {
+          "id": "diagram-records",
+          "type": "records-pipeline",
+          "layout": "wide",
+          "tag": "Expedientes Médicos Remotos",
+          "title": "Flujo Integral de Historiales Médicos y EHR",
+          "description": "Secuencia operativa estándar para gestionar documentación clínica y médico-legal de forma remota con trazabilidad total.",
+          "nodes": [
+            {
+              "step": "01",
+              "tag": "PASO 01 · RECEPCIÓN",
+              "title": "Recepción de Caso y Referencias",
+              "detail": "Registro de solicitudes clínicas, referencias médicas y expedientes legales en hojas de seguimiento estructuradas desde cero para evitar omisiones o retrasos.",
+              "toolsLabel": "Entregable",
+              "tools": "Hoja Estructurada de Seguimiento de Pacientes y Referencias"
+            },
+            {
+              "step": "02",
+              "tag": "PASO 02 · COMPILACIÓN",
+              "title": "Resumen Médico Cronológico",
+              "detail": "Revisión de historiales clínicos de múltiples consultas, ordenamiento cronológico estricto de fechas, diagnósticos y tratamientos, y armado de expedientes para bufetes y equipos médicos.",
+              "toolsLabel": "Entregable",
+              "tools": "Resumen Médico Cronológico y Expediente Indexado"
+            },
+            {
+              "step": "03",
+              "tag": "PASO 03 · REGISTRO EHR",
+              "title": "Documentación Clínica en EHR",
+              "detail": "Ingreso, verificación y actualización de datos demográficos, estados de referencia, notas de consulta y documentos adjuntos en Kareo y Tebra.",
+              "toolsLabel": "Plataformas",
+              "tools": "Kareo EHR · Tebra EHR"
+            },
+            {
+              "step": "04",
+              "tag": "PASO 04 · AGENDAMIENTO",
+              "title": "Coordinación Bilingüe de Citas",
+              "detail": "Programación y confirmación telefónica de citas médicas en inglés y español, verificando disponibilidad clínica y preparación del paciente.",
+              "toolsLabel": "Idiomas",
+              "tools": "Español (Nativo) · Inglés (B2)"
+            },
+            {
+              "step": "05",
+              "tag": "PASO 05 · CONSULTA",
+              "title": "Interpretación Médico–Paciente",
+              "detail": "Interpretación consecutiva precisa en tiempo real entre médicos y pacientes durante consultas para asegurar comprensión clara de síntomas e indicaciones.",
+              "toolsLabel": "Modalidad",
+              "tools": "Interpretación Telefónica y por Videollamada en Vivo"
+            },
+            {
+              "step": "06",
+              "tag": "PASO 06 · AUDITORÍA",
+              "title": "Control de Confidencialidad e Integridad",
+              "detail": "Verificación final de integridad documental, nomenclatura y privacidad estricta del paciente antes de la entrega a médicos, pacientes o bufetes.",
+              "toolsLabel": "Estándar",
+              "tools": "Confidencialidad Estricta y Verificación Cero Omisiones"
+            }
+          ]
+        },
+        {
+          "id": "diagram-content-review",
+          "type": "content-review",
+          "layout": "half",
+          "tag": "Control de Calidad Bilingüe",
+          "title": "Cómo Reviso Contenido Médico Bilingüe (EN / ES)",
+          "description": "Arquitectura de verificación clínica en cuatro filtros para instrucciones de pacientes, formularios y comunicaciones de salud.",
+          "nodes": [
+            {
+              "tag": "FILTRO 01",
+              "title": "Precisión Clínica y Anatómica",
+              "detail": "Verificar que síntomas, diagnósticos, procedimientos e indicaciones conserven el sentido médico exacto entre inglés y español.",
+              "toolsLabel": "Enfoque",
+              "tools": "Validación de Terminología Clínica y Prehospitalaria"
+            },
+            {
+              "tag": "FILTRO 02",
+              "title": "Coherencia Terminológica EN ↔ ES",
+              "detail": "Alinear términos médicos estándar en cuestionarios de ingreso, formularios de referencia y guías para pacientes en ambos idiomas.",
+              "toolsLabel": "Enfoque",
+              "tools": "Consistencia de Glosario Médico Bilingüe"
+            },
+            {
+              "tag": "FILTRO 03",
+              "title": "Comprensión y Claridad del Paciente",
+              "detail": "Eliminar ambigüedades para que el paciente comprenda con facilidad pasos de preparación, horarios de cita e instrucciones de seguimiento.",
+              "toolsLabel": "Enfoque",
+              "tools": "Redacción Clínica Clara y Accionable"
+            },
+            {
+              "tag": "FILTRO 04",
+              "title": "Tono Empático y Registro Cultural",
+              "detail": "Mantener un tono sereno, respetuoso y profesional adecuado para personas que atraviesan procesos médicos o médico-legales.",
+              "toolsLabel": "Enfoque",
+              "tools": "Comunicación Centrada en el Paciente"
+            }
+          ]
+        },
+        {
+          "id": "diagram-emergency",
+          "type": "emergency-flow",
+          "layout": "half",
+          "tag": "Metodología Clínica",
+          "title": "Flujo de Respuesta a Emergencias y Desescalada",
+          "description": "Metodología de emergencias prehospitalarias aplicada al soporte de pacientes de alta demanda y coordinación urgente.",
+          "nodes": [
+            {
+              "tag": "FASE 01",
+              "title": "Evaluación Rápida y Triaje",
+              "detail": "Identificar indicadores de urgencia en segundos mediante preguntas estructuradas y análisis sereno de la situación.",
+              "toolsLabel": "Aplicación Remota",
+              "tools": "Priorización de llamadas urgentes y referencias críticas"
+            },
+            {
+              "tag": "FASE 02",
+              "title": "Primeros Auxilios Psicológicos",
+              "detail": "Desescalar el estrés agudo mediante escucha activa, tono de voz sereno y orientación clara a pacientes y familiares.",
+              "toolsLabel": "Aplicación Remota",
+              "tools": "Atención empática a pacientes en momentos de ansiedad"
+            },
+            {
+              "tag": "FASE 03",
+              "title": "Flujo de Información Interdepartamental",
+              "detail": "Transmitir actualizaciones concisas y estructuradas entre despacho, médicos y personal administrativo sin pérdida de datos.",
+              "toolsLabel": "Aplicación Remota",
+              "tools": "Coordinación fluida entre médicos, soporte y bufetes"
+            },
+            {
+              "tag": "FASE 04",
+              "title": "Documentación Técnica Precisa",
+              "detail": "Registrar cada intervención, marca de tiempo y evolución con rigor objetivo.",
+              "toolsLabel": "Aplicación Remota",
+              "tools": "Notas clínicas en EHR y resúmenes cronológicos auditables"
+            }
+          ]
+        },
+        {
+          "id": "diagram-skills-map",
+          "type": "skills-map",
+          "layout": "half",
+          "tag": "Arquitectura de Competencias",
+          "title": "Mapa Interactivo de Habilidades y Herramientas",
+          "description": "Cuatro dominios operativos integrados que conectan criterio clínico con herramientas administrativas remotas.",
+          "nodes": [
+            {
+              "tag": "CLÚSTER 01",
+              "title": "Administración Médica",
+              "detail": "Preparación de expedientes médicos, resúmenes cronológicos para bufetes, procesamiento de referencias, agendamiento de citas y confidencialidad.",
+              "toolsLabel": "Entregables",
+              "tools": "Resúmenes Cronológicos · Control de Referencias · Expedientes"
+            },
+            {
+              "tag": "CLÚSTER 02",
+              "title": "Atención y Soporte al Paciente",
+              "detail": "Soporte bilingüe (EN/ES), interpretación médico–paciente en vivo, triaje prehospitalario, primeros auxilios psicológicos y escucha activa.",
+              "toolsLabel": "Idiomas",
+              "tools": "Español (Nativo) · Inglés (B2)"
+            },
+            {
+              "tag": "CLÚSTER 03",
+              "title": "Operaciones Clínicas y Calidad",
+              "detail": "Creación desde cero de hojas de seguimiento de pacientes y operaciones, flujo interdepartamental y revisión de contenido médico bilingüe.",
+              "toolsLabel": "Calidad",
+              "tools": "Trazabilidad Total · Revisión de Contenido EN/ES"
+            },
+            {
+              "tag": "CLÚSTER 04",
+              "title": "Software y Plataformas EHR",
+              "detail": "Operación diaria en plataformas EHR Kareo y Tebra, hojas de seguimiento en Microsoft Excel, documentación en Word y materiales en Canva.",
+              "toolsLabel": "Herramientas",
+              "tools": "Kareo · Tebra · Excel · Word · Canva"
+            }
+          ]
+        },
+        {
+          "id": "diagram-learning",
+          "type": "learning-transfer",
+          "layout": "half",
+          "tag": "Mentalidad de Crecimiento",
+          "title": "Lo Que He Aprendido: De Emergencias a Gestión Remota",
+          "description": "Cómo los hábitos forjados en respuesta a emergencias se transfieren directamente a operaciones médicas remotas.",
+          "nodes": [
+            {
+              "tag": "TRANSFERENCIA 01",
+              "fromLabel": "Triaje Prehospitalario Bajo Presión",
+              "title": "Priorización Serena de Colas Urgentes",
+              "detail": "El triaje en campo me enseñó a distinguir urgencias reales de tareas rutinarias al instante, aplicado hoy a referencias médicas y agendas diarias."
+            },
+            {
+              "tag": "TRANSFERENCIA 02",
+              "fromLabel": "Informes Técnicos de Incidentes",
+              "title": "Resúmenes Médico-Legales Cronológicos",
+              "detail": "Redactar informes prehospitalarios objetivos facilitó la elaboración de resúmenes médicos cronológicos claros y precisos para bufetes de abogados."
+            },
+            {
+              "tag": "TRANSFERENCIA 03",
+              "fromLabel": "Flujo Interdepartamental en Campo",
+              "title": "Hojas de Seguimiento Creadas Desde Cero",
+              "detail": "Coordinar comunicaciones entre equipos de emergencia me impulsó a diseñar hojas estructuradas en Excel cuando un equipo necesita visibilidad completa."
+            },
+            {
+              "tag": "TRANSFERENCIA 04",
+              "fromLabel": "Dominio Rápido de Protocolos Clínicos",
+              "title": "Adopción Ágil de Kareo y Tebra",
+              "detail": "Adaptarme rápido a protocolos clínicos exigentes me permite dominar nuevas plataformas EHR y flujos remotos con mínima curva de aprendizaje."
+            }
+          ]
+        }
+      ]
+    },
+    "skills": {
+      "eyebrow": "04 / COMPETENCIAS Y HERRAMIENTAS",
+      "title": "Habilidades y Plataformas Agrupadas por Área",
+      "subtitle": "Organizadas por dominio operativo, respaldadas por experiencia real en campo y administración médica (sin porcentajes ficticios).",
+      "clusters": [
+        {
+          "name": "Administración Médica",
+          "icon": "clipboard",
+          "items": [
+            "Preparación de Expedientes Médicos",
+            "Resúmenes Médicos Cronológicos (Bufetes)",
+            "Procesamiento de Referencias Médicas",
+            "Agendamiento y Confirmación de Citas",
+            "Registro de Datos Clínicos en EHR",
+            "Confidencialidad y Privacidad del Paciente"
+          ]
+        },
+        {
+          "name": "Atención y Soporte al Paciente",
+          "icon": "heart",
+          "items": [
+            "Soporte Bilingüe al Paciente (EN / ES)",
+            "Interpretación Médica Médico–Paciente",
+            "Triaje Prehospitalario de Pacientes",
+            "Primeros Auxilios Psicológicos",
+            "Desescalada de Crisis",
+            "Escucha Activa"
+          ]
+        },
+        {
+          "name": "Operaciones Clínicas y Calidad",
+          "icon": "layers",
+          "items": [
+            "Hojas de Seguimiento de Pacientes y Operaciones (Desde Cero)",
+            "Flujo de Información Interdepartamental",
+            "Revisión de Contenido Médico Bilingüe (EN / ES)",
+            "Informes Técnicos de Incidentes",
+            "Cumplimiento de Protocolos de Seguridad",
+            "Análisis Rápido de Necesidades"
+          ]
+        },
+        {
+          "name": "Software y Herramientas",
+          "icon": "terminal",
+          "items": [
+            "Kareo EHR",
+            "Tebra EHR",
+            "Microsoft Excel (Seguimiento y Control)",
+            "Microsoft Word y Suite Office",
+            "Canva (Materiales Visuales y de Salud)",
+            "Sistemas Telefónicos y Videollamadas Bilingües"
+          ]
+        }
+      ]
+    },
+    "education": {
+      "eyebrow": "05 / EDUCACIÓN Y FORMACIÓN",
+      "title": "Formación Clínica Certificada",
+      "items": [
+        {
+          "degree": "Técnico en Emergencias Prehospitalarias",
+          "honors": "Egresado con Honores",
+          "institution": "Cruz Roja — Seccional El Tigre",
+          "year": "2023",
+          "details": "Formación integral en atención prehospitalaria de emergencias, triaje de pacientes, protocolos de estabilización, documentación clínica y ética en salud."
+        }
+      ]
+    },
+    "languages": {
+      "eyebrow": "06 / IDIOMAS",
+      "title": "Perfil de Comunicación Bilingüe",
+      "subtitle": "Nivel de idioma presentado con total transparencia y alineado con flujos clínicos reales.",
+      "items": [
+        {
+          "language": "Español",
+          "level": "Nativo",
+          "badge": "Hablante Nativo",
+          "description": "Dominio completo a nivel clínico, médico-legal y de atención al paciente en documentación escrita, soporte telefónico y revisión de contenido de salud."
+        },
+        {
+          "language": "Inglés",
+          "level": "B2 — Intermedio Alto",
+          "badge": "MCER B2",
+          "description": "Dominio profesional efectivo para agendamiento telefónico de pacientes, interpretación médico–paciente, registro en EHR y revisión de contenido médico bilingüe."
+        }
+      ]
+    },
+    "setup": {
+      "eyebrow": "07 / INFRAESTRUCTURA REMOTA",
+      "title": "Estación de Trabajo Lista para Operación Remota",
+      "subtitle": "Hardware confiable, videollamadas en alta definición y continuidad eléctrica y de red para operaciones médicas a tiempo completo.",
+      "specs": [
+        {
+          "category": "Procesador",
+          "value": "Intel Core i5 (12.ª Generación)",
+          "detail": "Multitarea fluida entre plataformas EHR, hojas de cálculo y herramientas de llamadas"
+        },
+        {
+          "category": "Memoria y Almacenamiento",
+          "value": "20 GB RAM · 256 GB SSD",
+          "detail": "Manejo ágil de expedientes médicos PDF extensos y múltiples pestañas simultáneas"
+        },
+        {
+          "category": "Videoconferencia HD",
+          "value": "Configuración de Cámara HD 1080p (iPhone HD)",
+          "detail": "Imagen nítida y profesional para entrevistas, reuniones de equipo y coordinación clínica"
+        },
+        {
+          "category": "Energía y Conectividad",
+          "value": "Internet Estable y Electricidad Constante",
+          "detail": "Disponibilidad continua sincronizada con zona horaria VET (UTC-4) y horario EST"
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "08 / CONTACTO DIRECTO",
+      "title": "Listo para Apoyar a Tu Equipo Clínico o de Operaciones en Salud",
+      "subtitle": "Escríbeme directamente por correo electrónico para conversar sobre administración médica bilingüe, soporte al paciente o revisión de contenido de salud en español e inglés.",
+      "emailLabel": "Correo Electrónico Directo",
+      "copyButton": "Copiar Correo",
+      "copiedFeedback": "Correo copiado al portapapeles",
+      "sendEmailButton": "Enviar Correo",
+      "downloadCvButton": "Descargar CV (PDF)",
+      "printableCvButton": "CV Imprimible"
+    },
+    "footer": {
+      "copyright": "Francisco Ferrer — Asistente Virtual Médico Bilingüe y Especialista en Operaciones Clínicas.",
+      "note": "Etapa 3 · Diagramas SVG Interactivos y Transiciones Estilo Apple · Administrado desde content.json"
+    }
+  }
+}

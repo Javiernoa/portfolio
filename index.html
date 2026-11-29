@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="meta-title">Francisco Ferrer | Bilingual Medical Virtual Assistant &amp; Clinical Operations Specialist</title>
+  <meta
+    id="meta-description"
+    name="description"
+    content="Portfolio of Francisco Ferrer — Bilingual Medical Virtual Assistant, Prehospital Emergency Technician (Honors), and Clinical Operations Specialist (EN/ES) aligned with EST hours."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Francisco Ferrer | Bilingual Medical Virtual Assistant &amp; Clinical Operations Specialist" />
+  <meta
+    property="og:description"
+    content="Remote medical record preparation, EHR workflows (Kareo, Tebra), bilingual patient support (EN/ES), and clinical operations aligned with EST hours."
+  />
+
+  <!-- Google Fonts: Space Grotesk, DM Sans, IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data for SEO -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Francisco Ferrer",
+      "jobTitle": "Bilingual Medical Virtual Assistant & Clinical Operations Specialist",
+      "email": "mailto:Javiernoa@icloud.com",
+      "knowsLanguage": ["Spanish", "English"],
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Cruz Roja Seccional El Tigre"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="nav.skipToContent">Skip to main content</a>
+
+  <!-- Scroll Progress Telemetry Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- Local file:// notice (only shown if opened without HTTP server) -->
+  <div id="local-mode-banner" class="local-banner" hidden role="status">
+    <span>Running in local file preview mode. When hosted on Vercel or a local server, edits in <code>content.json</code> load dynamically.</span>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Francisco Ferrer Home">
+        <span class="brand-mark" aria-hidden="true">FF</span>
+        <span class="brand-text">
+          <span class="brand-name">Francisco Ferrer</span>
+          <span class="brand-sub">VET · EST-Aligned</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link" data-nav-target="about" data-i18n="nav.about">About</a></li>
+          <li><a href="#experience" class="nav-link" data-nav-target="experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#workflows" class="nav-link" data-nav-target="workflows" data-i18n="nav.workflows">Workflows</a></li>
+          <li><a href="#skills" class="nav-link" data-nav-target="skills" data-i18n="nav.skills">Skills &amp; Tools</a></li>
+          <li><a href="#education" class="nav-link" data-nav-target="education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#setup" class="nav-link" data-nav-target="setup" data-i18n="nav.setup">Remote Setup</a></li>
+          <li><a href="#contact" class="nav-link" data-nav-target="contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a href="resume.html" class="btn btn-ghost btn-sm" data-i18n="nav.printableCv">Printable CV</a>
+          <button
+            type="button"
+            id="lang-toggle"
+            class="lang-toggle"
+            aria-label="Cambiar a Español"
+          >
+            <span class="lang-dot" aria-hidden="true"></span>
+            <span id="lang-toggle-text">ES</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="top" class="hero-section">
+      <div class="hero-grid-bg" id="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-ambient-glow" id="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="status-pill hero-anim">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.statusBadge">Available for Remote Roles · VET (UTC-4) / EST-Aligned Hours</span>
+          </div>
+
+          <h1 class="hero-name hero-anim" data-i18n="hero.name">Francisco Ferrer</h1>
+          <p class="hero-headline hero-anim" data-i18n="hero.headline">
+            Bilingual Medical Virtual Assistant &amp; Clinical Operations Specialist
+          </p>
+          <p class="hero-subheadline hero-anim" data-i18n="hero.subheadline">
+            Combining hands-on prehospital emergency triage with structured remote medical record compilation, EHR administration (Kareo, Tebra), and accurate English/Spanish healthcare communication.
+          </p>
+
+          <div class="hero-cta-group hero-anim">
+            <a
+              id="hero-cv-download"
+              href="assets/Francisco_Ferrer_CV.pdf"
+              download="Francisco_Ferrer_CV.pdf"
+              class="btn btn-primary btn-magnetic"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span data-i18n="hero.primaryCta">Download CV (PDF)</span>
+            </a>
+
+            <a href="resume.html" class="btn btn-secondary btn-magnetic">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polyline points="6 9 6 2 18 2 18 9" />
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                <rect x="6" y="14" width="12" height="8" />
+              </svg>
+              <span data-i18n="hero.secondaryCta">Open Printable CV</span>
+            </a>
+
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.tertiaryCta">Contact via Email</a>
+          </div>
+
+          <dl class="quick-facts hero-anim" id="hero-quick-facts"></dl>
+        </div>
+
+        <!-- Monogram / Photo Card -->
+        <aside class="hero-identity-card interactive-card hero-card-anim" aria-label="Identity Badge">
+          <div class="identity-frame" id="identity-frame">
+            <!-- Custom Geometric SVG Monogram (replaceable via profilePhoto in content.json) -->
+            <svg
+              id="monogram-svg"
+              class="monogram-svg"
+              viewBox="0 0 240 240"
+              role="img"
+              aria-label="Francisco Ferrer Monogram FF"
+            >
+              <defs>
+                <linearGradient id="ff-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2DD4BF" />
+                  <stop offset="100%" stop-color="#38BDF8" />
+                </linearGradient>
+                <pattern id="telemetry-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+                  <circle cx="2" cy="2" r="1" fill="#1E293B" />
+                </pattern>
+              </defs>
+              <rect x="4" y="4" width="232" height="232" rx="24" fill="#0B1120" stroke="#1E293B" stroke-width="2" />
+              <rect x="16" y="16" width="208" height="208" rx="18" fill="url(#telemetry-dots)" />
+              <circle
+                id="monogram-orbit"
+                cx="120"
+                cy="120"
+                r="84"
+                fill="none"
+                stroke="url(#ff-grad)"
+                stroke-width="1.5"
+                stroke-dasharray="6 6"
+              />
+              <circle cx="120" cy="120" r="68" fill="#111827" stroke="#1E293B" stroke-width="1.5" />
+              <!-- ECG / Telemetry Accent Line -->
+              <polyline
+                id="monogram-ecg"
+                points="32,120 64,120 74,104 84,138 94,112 102,120 138,120 146,108 156,134 166,114 174,120 208,120"
+                fill="none"
+                stroke="#2DD4BF"
+                stroke-opacity="0.45"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <!-- Monogram Letters FF -->
+              <text
+                id="monogram-letters"
+                x="120"
+                y="134"
+                text-anchor="middle"
+                fill="url(#ff-grad)"
+                font-family="'Space Grotesk', sans-serif"
+                font-size="54"
+                font-weight="700"
+                letter-spacing="3"
+              >
+                FF
+              </text>
+            </svg>
+            <img id="profile-photo-img" class="profile-photo" src="" alt="Francisco Ferrer" hidden />
+          </div>
+
+          <div class="identity-meta">
+            <div class="identity-row">
+              <span class="mono-label">ROLE</span>
+              <span class="mono-val">Medical VA · Clinical Ops</span>
+            </div>
+            <div class="identity-row">
+              <span class="mono-label">LANGUAGES</span>
+              <span class="mono-val">ES (Native) · EN (B2)</span>
+            </div>
+            <div class="identity-row">
+              <span class="mono-label">TIMEZONE</span>
+              <span class="mono-val">VET (UTC-4) / EST Sync</span>
+            </div>
+            <div class="identity-row">
+              <span class="mono-label">CREDENTIAL</span>
+              <span class="mono-val">EMT-P · Cruz Roja (Honors)</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section" data-section="about">
+      <div class="container">
+        <div class="section-header reveal-header">
+          <p class="eyebrow" data-i18n="about.eyebrow">01 / PROFILE &amp; GROWTH MINDSET</p>
+          <h2 class="section-title" data-i18n="about.title">Clinical Precision Meets Remote Operational Discipline</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal-block" id="about-paragraphs"></div>
+          <div class="pillars-stack" id="about-pillars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="section section-alt" data-section="experience">
+      <div class="container">
+        <div class="section-header reveal-header">
+          <p class="eyebrow" data-i18n="experience.eyebrow">02 / CAREER EXPERIENCE</p>
+          <h2 class="section-title" data-i18n="experience.title">From Prehospital Emergency Care to Remote Medical Administration</h2>
+        </div>
+
+        <div class="experience-list" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- WORKFLOWS & DIAGRAMS SECTION -->
+    <section id="workflows" class="section" data-section="workflows">
+      <div class="container">
+        <div class="section-header reveal-header">
+          <p class="eyebrow" data-i18n="workflows.eyebrow">03 / VISUAL WORKFLOWS &amp; ARCHITECTURE</p>
+          <h2 class="section-title" data-i18n="workflows.title">How I Execute Remote Clinical &amp; Bilingual Operations</h2>
+          <p class="section-subtitle" data-i18n="workflows.subtitle">
+            Structured, repeatable workflows designed for zero-error record handling, clear bilingual communication, and patient confidentiality.
+          </p>
+        </div>
+
+        <div class="workflows-grid" id="workflows-grid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS & TOOLS SECTION -->
+    <section id="skills" class="section section-alt" data-section="skills">
+      <div class="container">
+        <div class="section-header reveal-header">
+          <p class="eyebrow" data-i18n="skills.eyebrow">04 / COMPETENCIES &amp; TOOLSTACK</p>
+          <h2 class="section-title" data-i18n="skills.title">Skills &amp; Platforms Grouped by Operational Cluster</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">
+            Organized by functional domain—backed by direct clinical and administrative execution rather than arbitrary self-ratings.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & LANGUAGES SPLIT -->
+    <section id="education" class="section" data-section="education">
+      <div class="container two-col-sections">
+        <div>
+          <div class="section-header reveal-header">
+            <p class="eyebrow" data-i18n="education.eyebrow">05 / EDUCATION &amp; CREDENTIALS</p>
+            <h2 class="section-title" data-i18n="education.title">Formal Clinical Training</h2>
+          </div>
+          <div id="education-list"></div>
+        </div>
+
+        <div id="languages">
+          <div class="section-header reveal-header">
+            <p class="eyebrow" data-i18n="languages.eyebrow">06 / LANGUAGES</p>
+            <h2 class="section-title" data-i18n="languages.title">Bilingual Communication Profile</h2>
+            <p class="section-subtitle" data-i18n="languages.subtitle">
+              Transparent language proficiency aligned with real clinical and administrative workflows.
+            </p>
+          </div>
+          <div class="languages-stack" id="languages-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REMOTE-READY SETUP SECTION -->
+    <section id="setup" class="section section-alt" data-section="setup">
+      <div class="container">
+        <div class="section-header reveal-header">
+          <p class="eyebrow" data-i18n="setup.eyebrow">07 / REMOTE-READY INFRASTRUCTURE</p>
+          <h2 class="section-title" data-i18n="setup.title">Dedicated Home Office Workstation</h2>
+          <p class="section-subtitle" data-i18n="setup.subtitle">
+            Reliable hardware, HD video capability, and uninterrupted power/connectivity built for full-time remote healthcare operations.
+          </p>
+        </div>
+
+        <div class="setup-grid" id="setup-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section" data-section="contact">
+      <div class="container">
+        <div class="contact-card interactive-card reveal-contact">
+          <p class="eyebrow" data-i18n="contact.eyebrow">08 / DIRECT CONTACT</p>
+          <h2 class="section-title" data-i18n="contact.title">Ready to Support Your Clinical or Healthcare Operations Team</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle">
+            Reach out directly via email to discuss bilingual medical administration, patient support, or Spanish/English healthcare content review.
+          </p>
+
+          <div class="email-box">
+            <div class="email-details">
+              <span class="mono-label" data-i18n="contact.emailLabel">Direct Email</span>
+              <a id="contact-email-link" href="mailto:Javiernoa@icloud.com" class="email-address">Javiernoa@icloud.com</a>
+            </div>
+            <div class="email-actions">
+              <button type="button" id="copy-email-btn" class="btn btn-secondary btn-sm">
+                <span data-i18n="contact.copyButton">Copy Email</span>
+              </button>
+              <a id="mailto-btn" href="mailto:Javiernoa@icloud.com" class="btn btn-primary btn-sm">
+                <span data-i18n="contact.sendEmailButton">Send an Email</span>
+              </a>
+            </div>
+          </div>
+          <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+
+          <div class="contact-footer-links" id="extra-contact-links">
+            <a
+              id="contact-cv-download"
+              href="assets/Francisco_Ferrer_CV.pdf"
+              download="Francisco_Ferrer_CV.pdf"
+              class="btn btn-ghost btn-sm"
+              data-i18n="contact.downloadCvButton"
+            >
+              Download CV (PDF)
+            </a>
+            <a href="resume.html" class="btn btn-ghost btn-sm" data-i18n="contact.printableCvButton">Printable Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copyright">Francisco Ferrer — Bilingual Medical Virtual Assistant &amp; Clinical Operations Specialist.</p>
+      <p class="footer-note" data-i18n="footer.note">Stage 3 · Interactive SVG Architecture & Apple-Style Scroll Motion · Powered by content.json</p>
+    </div>
+  </footer>
+
+  <!-- GSAP 3 + ScrollTrigger (Lightweight CDN, zero build step) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="diagrams.js" defer></script>
+  <script src="animations.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
